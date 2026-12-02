@@ -1,5 +1,8 @@
 # Contributing
 
+> [!WARNING]
+> **This repository is deprecated.** compact-js and platform-js have moved to [midnightntwrk/compact-js](https://github.com/midnightntwrk/compact-js) and [midnightntwrk/platform-js](https://github.com/midnightntwrk/platform-js). Send code contributions to those repositories and follow their contribution guides. Pull requests that change `compact-js/` or `platform-js/` here will not be accepted.
+
 We welcome your contributions to the Midnight network! By contributing, you'll play a vital role in shaping the future of a blockchain focused on data privacy.
 
 ## Developer Certificate of Origin (DCO)
