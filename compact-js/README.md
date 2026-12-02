@@ -1,5 +1,8 @@
 # Compact.js
 
+> [!WARNING]
+> **Moved.** Compact.js now lives in [midnightntwrk/compact-js](https://github.com/midnightntwrk/compact-js) and is published as [`@midnightntwrk/compact-js`](https://www.npmjs.com/package/@midnightntwrk/compact-js). This copy is kept for reference only and will not be updated.
+
 ## Introduction
 
 Compact.js provides a Typescript-based execution environment for smart contracts

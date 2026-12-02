@@ -47,8 +47,8 @@ Lower-level npm packages that provide the foundation for frameworks. compact-js 
 | ledger-v8 | [midnightntwrk/midnight-ledger](https://github.com/midnightntwrk/midnight-ledger) | TypeScript bindings for the ledger. npm: `@midnight-ntwrk/ledger-v8` |
 | onchain-runtime-v3 | [midnightntwrk/midnight-ledger](https://github.com/midnightntwrk/midnight-ledger) | WASM on-chain runtime as an npm package. npm: `@midnight-ntwrk/onchain-runtime-v3` |
 | compact-runtime | [LFDT-Minokawa/compact](https://github.com/LFDT-Minokawa/compact) | Runtime support for compiled Compact contracts. npm: `@midnight-ntwrk/compact-runtime` |
-| platform-js | [midnightntwrk/midnight-sdk](https://github.com/midnightntwrk/midnight-sdk) (this repo) | Core abstractions and types used by compact-js, wallet-sdk, and midnight-js |
-| compact-js | [midnightntwrk/midnight-sdk](https://github.com/midnightntwrk/midnight-sdk) (this repo) | TypeScript execution environment for compiled Compact contracts. Used by midnight-js and Toolkit |
+| platform-js | [midnightntwrk/platform-js](https://github.com/midnightntwrk/platform-js) | Core abstractions and types used by compact-js, wallet-sdk, and midnight-js. npm: `@midnightntwrk/platform-js` |
+| compact-js | [midnightntwrk/compact-js](https://github.com/midnightntwrk/compact-js) | TypeScript execution environment for compiled Compact contracts. Used by midnight-js and Toolkit. npm: `@midnightntwrk/compact-js` |
 
 ### Frameworks
 

@@ -1,5 +1,8 @@
 # Compact.js (Command Line Utilities)
 
+> [!WARNING]
+> **Moved.** This package now lives in [midnightntwrk/compact-js](https://github.com/midnightntwrk/compact-js) and is published as [`@midnightntwrk/compact-js-command`](https://www.npmjs.com/package/@midnightntwrk/compact-js-command). This copy is kept for reference only and will not be updated.
+
 ## Introduction
 
 Provides an opinionated command line interface for Compact.js, allowing `compactc` compiled contracts to be
